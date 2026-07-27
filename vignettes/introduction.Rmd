@@ -1,0 +1,26 @@
+---
+title: "Introduction to BayesStructure"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Introduction to BayesStructure}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+```
+
+`BayesStructure` separates three tasks: defining an exact ordered structure,
+constructing posterior propensities, and simulating coherent constrained
+pathways.
+
+```{r}
+library(BayesStructure)
+
+s <- define_structure(8, c(4, 2, 1))
+set.seed(1)
+p <- matrix(runif(24, 0.2, 0.9), 8, 3)
+p <- t(apply(p, 1, cummin))
+simulate_pathway(p, s, seed = 1)
+```

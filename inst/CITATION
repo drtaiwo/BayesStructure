@@ -1,0 +1,29 @@
+citHeader("To cite BayesStructure in publications, use:")
+
+bibentry(
+  bibtype = "Manual",
+  title = "BayesStructure: Bayesian Prediction and Simulation under Structural Constraints",
+  author = c(
+    person(
+      given = "Taiwo Mobolaji",
+      family = "Adegoke"
+    ),
+    person(
+      given = "Oladapo Muyiwa",
+      family = "Oladoja"
+    ),
+    person(
+      given = "Waheed Babatunde",
+      family = "Yahya"
+    )
+  ),
+  year = "2026",
+  note = "R package version 0.1.0",
+  url = "https://github.com/drtaiwo/BayesStructure",
+  textVersion = paste(
+    "Adegoke, T. M., Oladoja, O. M., and  Yahya, W. B.",
+    "BayesStructure: Bayesian Prediction and Simulation under Structural Constraints.",
+    "R package version 0.1.0.",
+    "Available at https://github.com/drtaiwo/BayesStructure."
+  )
+)

@@ -1,0 +1,1 @@
+\name{BayesStructure-package}\alias{BayesStructure-package}\alias{BayesStructure}\title{BayesStructure}\description{Bayesian posterior transport and constrained structured simulation.}\docType{package}
